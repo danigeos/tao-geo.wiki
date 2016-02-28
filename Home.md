@@ -1,5 +1,8 @@
 Welcome to the tAo wiki!
 
+More info on tAo in this website:
+https://sites.google.com/site/daniggcc/software/tao
+
 tAo is a C program for Linux to calculate the flexure of the lithosphere and, 
 more in general, to numerically simulate the formation of foreland basins in 
 pseudo 2D (vertical cross section). 
